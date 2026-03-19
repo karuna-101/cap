@@ -1,5 +1,5 @@
 ---
-
+import ARColorCapture from '../components/ARColorCapture.svelte';
 ---
 
 <html lang="en">
@@ -8,10 +8,11 @@
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<link rel="icon" href="/favicon.ico" />
 		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
+		<meta name="description" content="Experience augmented reality color capture. Scan markers to bring 3D objects to life with real-time color changes!" />
+		<title>AR Color Capture - Augmented Reality Experience</title>
 	</head>
 	<body>
-		<h1>Astro</h1>
+		<h1>AR Color Capture App</h1>
+		<ARColorCapture client:load />
 	</body>
 </html>
